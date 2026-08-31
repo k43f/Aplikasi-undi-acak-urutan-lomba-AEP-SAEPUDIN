@@ -1,0 +1,8 @@
+{
+  "name": "Remix Random v2 - Pengacak Urutan LCC Tk.Kab",
+  "description": "Aplikasi interaktif pengacakan babak, regu, dan paket soal Lomba Cerdas Cermat (LCC) MKPS Dinas Pendidikan Kabupaten Garut dengan fitur Roda Putar dan Mesin Rolet vertikal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random v2 - Pengacak Urutan LCC | Aep Saepudin, M.Pd</title>
+    <meta name="description" content="Aplikasi Acak Urutan Lomba Cerdas Cermat (LCC) MKPS Dinas Pendidikan Kabupaten Garut Tahun 2026" />
+    <meta property="og:title" content="Random v2 - Pengacak Urutan LCC" />
+    <meta property="og:description" content="Aplikasi Acak Urutan Lomba Cerdas Cermat (LCC) MKPS Dinas Pendidikan Kabupaten Garut" />
+    <meta property="og:type" content="website" />
+    <style>
+      @media print {
+        body * {
+          visibility: hidden;
+        }
+        #official-print-area, #official-print-area * {
+          visibility: visible;
+        }
+        #official-print-area {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          margin: 0;
+          padding: 15mm;
+          box-shadow: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
